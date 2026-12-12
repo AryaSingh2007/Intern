@@ -1,0 +1,104 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+<!-- image intern start -->
+<!-- <div class="row"> -->
+    <!-- <div class="col-12">
+        <img src="{% static 'images/intern.png' %}" class="m-0" width="100%" alt="">
+    </div>
+</div> -->
+<!-- end intern image -->
+
+<!-- start type of company -->
+
+<div class="row m-4">
+    <h4 ><b>Browse by Category</b></h4>
+    <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+                
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+  
+    
+    
+    
+      <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+   
+    
+      <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+      <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+      <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+      <div class="col-2 my-3">
+        <div class="card w-25% text-center ">
+            <div class="">
+            <i class="fa-solid fa-home  border border-1 rounded-5 text-light mt-2 col1  p-2"  ></i>
+            <p style="color: navy;" > <b>IIT & Software</b></p>
+            </div>
+        </div>
+    </div>
+   
+</div>
+
+<!-- end type of company -->
+
+<!-- start type of company for apply -->
+
+<div class="row  ms-3 "> 
+    <h3><b>Latest Internship Opportunities</b></h3>
+    {% for x in getdata %}
+    <div class="col-3  ms-5 m-3" > 
+         <div class="card">
+            <img src="/{{x.logo}}" class="card-img-top company-logo" alt="Wipro">
+            <div class="card-body">
+                <p class="m-0 fs-5"> <b>{{x.title}} </b>
+                <p>{{x.company_name}}</p>
+                <p><i class="fa-solid fa-location"></i> {{x.location}} <br>
+                   <i class="fa-solid fa-location"></i>  {{x.stipend}}<br>
+                  <i class="fa-solid fa-location"></i>  {{x.duration}} <br>
+                  <i class="fa-solid fa-location"></i>  {{x.work_mode}} <br>
+                  <i class="fa-solid fa-location"></i>  {{x.skills_required}}</p>
+                  <p class="m-0"> <small>{{x.description}} </small></p>
+               <button class="btn  text-light" style="background:navy;"><a href="/data/" style="color: white; text-decoration: none;">Apply Now</a></button>
+            </div>
+            </div>
+        </div> 
+     {% endfor %}
+     
+
+</div>
+
+<!-- end type of company for apply -->
+
+{% endblock %}

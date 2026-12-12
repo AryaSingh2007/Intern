@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block xyz %}
+
+<div class="container">
+    <form action="" method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+    <div class="row my-2">
+        <div class="col-sm-6"><label for="">Name:</label><br><input type="text" placeholder="Enter" class="form-control" name="name" id=""></div>
+        
+        <div class="col-sm-6"><label for="">Email:</label><br><input type="email" placeholder="Enter email address" class="form-control" name="email" id=""></div>
+    </div>
+
+    <div class="row my-2">
+        <div class="col-sm-6"><label for="">Mobile Number:</label><br><input type="number" placeholder="Enter phone number" class="form-control" name="mobile" id=""></div>
+        <div class="col-sm-6"><label for="">Date of Birth:</label><br><input type="date" placeholder="Enter  date of birth" class="form-control" name="birth" id=""></div>
+    </div>
+
+    <div class="row my-2">
+        <div class="col-sm-6"><label for="">Gender:</label><br><input type="radio"  name="gender" value="Female" id="">Female <input type="radio" value="Male" name="gender"   id="">Male</div>
+        <div class="col-sm-6"><label for="">State:</label><br><select name="state" class="form-select" id="">
+            <option value="">--Select State--</option>
+            <option value="Pratapgarh">Pratapgarh</option>
+            <option value="Amethi">Amethi</option>
+            <option value="Sultanpur">Sultanpur</option>
+            <option value="Lucknow">Lucknow</option>
+            <option value="">Ayodhya</option>
+            <option value="Prayagraj">Prayagraj</option>
+            <option value="Varanasi">Varanasi</option>
+            <option value="Kanpur">Kanpur</option>
+            <option value="">Raebareli</option>
+            <option value="Unnao">Unnao</option>
+            <option value="Agra">Agra</option>
+            <option value="Meerut">Meerut</option>
+            <option value="Mathura">Mathura</option>
+        </select></div>
+    </div>
+
+    <div class="row my-2">
+        <div class="col-sm-6"><label for="">College/ University Name:</label><br><input type="text" class="form-control" placeholder="College / University name" name="college" id=""></div>
+        <div class="col-sm-6"><label for="">Course:</label> <br><select name="course" class="form-select" id="">
+            <option value="">--Select Course--</option>
+            <option value="Diploma CSE">Diploma CSE</option>
+            <option value="Diploma IT">Diploma IT</option>
+            <option value="B.Tech CSE">B.Tech CSE</option>
+            <option value="B.Tech IT">B.Tech IT</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="B.Sc Computer Science">B.Sc Computer Science</option>
+            <option value="M.Sc Computer Science">M.Sc Computer Science</option>
+            <option value="BBA">BBA</option>
+            <option value="MBA">MBA</option>
+            <option value="Other">other</option>
+        </select></div>
+    </div>
+
+    <div class="row my-2">
+        <div class="col-sm-6"><label for="">Year/Semester:</label><br><select class="form-select" name="year" id="">
+            <option value="">--Select year/Semester--</option>
+            <option value="First year">  First year</option>
+            <option value="Second year">  Second year</option>
+            <option value="Third year">  Third year</option>
+            <option value="Firth year">  Forth year</option>
+            <option value="Final year">  Final year</option>
+            <option value="First sem">  First sem</option>
+            <option value="second sem">second sem</option>
+            <option value="third sem"> third sem</option>
+            <option value="forth sem">forth sem</option>
+            <option value="six sem">six sem</option>
+            <option value="seven sem">seven sem</option>
+            <option value="eight sem">eight sem</option>
+        </select></div>
+        <div class="col-sm-6"><label for="">Skills:</label><br><input type="text" class="form-control" placeholder="Select your Skills" name="skills" id=""></div>
+    </div> 
+     <div class="row">
+        <div class="col-sm-6"><label for="">Resume:</label><br><input type="file" class="form-control" placeholder="Enter your resume" name="resume" id=""></div>
+        <div class="col-sm-6"><label for="">Photo:</label><br><input type="file" class="form-control" placeholder="Enter your image" name="pic" id=""></div>
+    </div> 
+
+    <div class="row">
+        <div class="col-sm-6"><label for="">Address:</label><br><input type="text" class="form-control" name="address" placeholder="Enter Address" id=""></div>
+        <div class="col-sm-6 mt-4 p-2"><input type="submit" value="submit" style="background: navy; color: white; border: none; border-radius: 10px; width: 100px;"  name="" id=""></div>
+    </div>
+    </form>
+</div>
+
+{% endblock  %}
